@@ -19,7 +19,7 @@ public class UserData {
     @Column(name = "USER_ID")
     private String id;
 
-    @Column(name = "NAMES")
+    @Column(name = "FIRST_NAME")
     private String names;
 
     @Column(name = "LAST_NAMES")

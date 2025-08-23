@@ -1,7 +1,7 @@
 package co.com.pragma.r2dbc;
 
-import co.com.pragma.model.usuario.User;
-import co.com.pragma.model.usuario.gateways.UserGateway;
+import co.com.pragma.model.user.User;
+import co.com.pragma.model.user.gateways.UserGateway;
 import org.springframework.stereotype.Repository;
 import reactor.core.publisher.Mono;
 

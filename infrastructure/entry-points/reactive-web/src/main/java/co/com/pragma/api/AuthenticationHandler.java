@@ -1,6 +1,6 @@
 package co.com.pragma.api;
 
-import co.com.pragma.model.usuario.User;
+import co.com.pragma.model.user.User;
 import co.com.pragma.usecase.register.RegisterUseCase;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Component;

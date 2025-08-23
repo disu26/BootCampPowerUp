@@ -11,6 +11,13 @@ spring:
       path: "/h2"
   profiles:
     include: null
+  r2dbc:
+    url: r2dbc:postgresql://bootcamp-pragma-instance-1.c368ao8ear1s.us-east-2.rds.amazonaws.com
+    username: master
+    password: FJtTvQ61PPVJ2IuBLbW9
+  sql:
+      init:
+        mode: always
 management:
   endpoints:
     web:

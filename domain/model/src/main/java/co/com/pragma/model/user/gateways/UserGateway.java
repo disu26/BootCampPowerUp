@@ -1,6 +1,6 @@
-package co.com.pragma.model.usuario.gateways;
+package co.com.pragma.model.user.gateways;
 
-import co.com.pragma.model.usuario.User;
+import co.com.pragma.model.user.User;
 import reactor.core.publisher.Mono;
 
 public interface UserGateway {
